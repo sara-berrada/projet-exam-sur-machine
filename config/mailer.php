@@ -21,7 +21,7 @@
 define('SMTP_HOST',       'smtp.gmail.com');
 define('SMTP_PORT',       587);
 define('SMTP_USER',       'saraberradamnimene@gmail.com');
-define('SMTP_PASS',       'sfatzoamxkuxzina');
+define('SMTP_PASS',       '-----------');
 define('SMTP_FROM_NAME',  'EventHub Pro — ENSA Marrakech');
 define('SMTP_ENCRYPTION', 'tls');
 
